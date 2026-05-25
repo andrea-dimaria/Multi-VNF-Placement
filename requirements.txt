@@ -1,0 +1,19 @@
+# Multi-VNF-Placement — Python 3.10.20
+# Core RL framework
+stable-baselines3==2.8.0
+sb3-contrib==2.8.0
+
+# Custom Gymnasium environment
+gymnasium==1.2.3
+
+numpy==1.26.4
+
+# Data loading (Excel configuration)
+openpyxl==3.1.5
+
+# TensorBoard logging
+tensorboard==2.20.0
+tqdm==4.67.3
+
+# Optional: PyTorch (CPU) — required by stable-baselines3
+torch==2.5.1
